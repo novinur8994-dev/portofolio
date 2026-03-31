@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* menambah kan warna primary dan secondary */
+@theme {
+    --color-biru-dark: #23355C;
+    --color-biru-muda: #38BDF8;
+    --color-abu: #87ACBC;
+}
+
